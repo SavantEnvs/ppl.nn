@@ -1,0 +1,9 @@
+project: savantenvs/ppl.nn
+target: fuzz_pmx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pmx/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pmx
+    libfuzzer: true
+    timeout: 10
